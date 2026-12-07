@@ -3,6 +3,6 @@
     "description": "Plugin de Xuper para Nuvio",
     "manifestVersion": 1,
     "pluginLists": [
-        "https://raw.githubusercontent.com/akaelpipilin/xuper-cs3/main/plugins.json"
+        "https://raw.githubusercontent.com/akaelpipilin/XuperTV-cs3/main/plugins.json""
     ]
 }
