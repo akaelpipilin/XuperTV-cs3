@@ -1,7 +1,7 @@
 {
     "name": "Xuper TV Repo",
     "description": "Plugin de Xuper para Nuvio",
-    "manifestVersion": 1.2,
+    "manifestVersion": 3,
     "pluginLists": [
         "https://raw.githubusercontent.com/akaelpipilin/XuperTV-cs3/main/plugins.json"
     ]
